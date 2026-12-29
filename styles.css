@@ -1,0 +1,72 @@
+body{
+    background-color:antiquewhite;
+}
+.topper{
+    display: grid;
+    grid-template-columns: 3;
+    grid-template-rows: 2;
+}
+.ratimage{
+    grid-column: 3;
+    grid-row: 2;
+    background-image: url(images/rat1.jpg);
+    background-position: center;
+    background-size: cover;
+    height:200px;
+}
+#goal{
+    grid-column: 2;
+    grid-row:1;
+
+}
+.todo{
+    display: grid;
+    grid-template-columns: 4;
+    grid-template-rows: 3;
+
+}
+.calendar{
+    grid-column: 1;
+    grid-row: 1;
+}
+.javatodo{
+    grid-column: 2;
+    grid-row: 1;
+}
+.goalList{
+    grid-column: 3;
+    grid-row: 1;
+    font-size: 30px;
+}
+.successPlan{
+    display: grid;
+    grid-template-columns: 2;
+    grid-template-rows: 2;
+    gap: 10px;
+}
+.career{
+    grid-column: 1;
+    grid-row: 1;
+    height: 200px;
+    border-style:groove;
+    font-size: 20px;
+}
+.health{
+    grid-column: 2;
+    grid-row: 1;
+    border-style: groove;
+    font-size: 20px;
+}
+.clean{
+    grid-column: 1;
+    grid-row: 2;
+    border-style: groove;
+    height: 200px;
+    font-size: 20px;
+}
+.credit{
+    grid-column: 2;
+    grid-row: 2;
+    border-style: groove;
+    font-size: 20px;
+}
